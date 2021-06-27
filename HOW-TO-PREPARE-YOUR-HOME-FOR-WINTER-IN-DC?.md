@@ -1,4 +1,4 @@
-The fall season is a good time to start thinking about getting one’s home ready for the cold weather. It is a bittersweet reminder that winter is soon approaching. The winter months bring in harsh and colder weather leading to a higher energy load at home. Preparing ahead of time for winter can save a homeowner from the trouble of dealing with snow dangers.  
+``The fall season is a good time to start thinking about getting one’s home ready for the cold weather. It is a bittersweet reminder that winter is soon approaching. The winter months bring in harsh and colder weather leading to a higher energy load at home. Preparing ahead of time for winter can save a homeowner from the trouble of dealing with snow dangers.  
 
 Here are a few key points to consider while getting a home ready for the winter. 
 
